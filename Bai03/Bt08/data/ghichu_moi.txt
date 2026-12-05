@@ -1,0 +1,4 @@
+Dòng 1: Sinh viên thực hiện: Trần Huỳnh Vũ (MSSV: CD-CNTT18B33)
+Dòng 2: Lớp CĐ-CNTT18B - Trường Cao đẳng Kỹ thuật Công nghệ Nha Trang
+Dòng 3: Thực hành quản lý thư mục và tập tin với module fs trong Node.js
+Dòng 4: Thao tác hoàn tất: tạo thư mục, ghi file, đổi tên, đọc và xóa file tạm
