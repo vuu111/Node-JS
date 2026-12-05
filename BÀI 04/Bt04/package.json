@@ -1,0 +1,16 @@
+{
+  "name": "bai04-bt04-grade-calculator",
+  "version": "1.0.0",
+  "description": "Bài 04: Xây dựng ứng dụng tính điểm học tập với Express + Handlebars",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^5.0.0",
+    "hbs": "^4.2.0"
+  }
+}

@@ -1,0 +1,36 @@
+<h1>{{#if isEdit}}Chỉnh sửa sách ({{book.ma}}){{else}}Thêm sách mới vào thư viện{{/if}}</h1>
+
+{{#if errorMessage}}
+<div class="error-box"><strong>Lỗi dữ liệu:</strong> {{errorMessage}}</div>
+{{/if}}
+
+<form action="{{actionUrl}}" method="POST">
+    <div class="field">
+        <label for="ma">Mã sách</label>
+        <input id="ma" type="text" name="ma" value="{{book.ma}}" {{#if isEdit}}readonly{{/if}} placeholder="VD: S011" />
+    </div>
+    <div class="field">
+        <label for="ten">Tên sách</label>
+        <input id="ten" type="text" name="ten" value="{{book.ten}}" placeholder="Nhập tên sách" />
+    </div>
+    <div class="field">
+        <label for="tacGia">Tác giả</label>
+        <input id="tacGia" type="text" name="tacGia" value="{{book.tacGia}}" placeholder="Nhập tên tác giả" />
+    </div>
+    <div class="field">
+        <label for="theLoai">Thể loại</label>
+        <input id="theLoai" type="text" name="theLoai" value="{{book.theLoai}}" placeholder="VD: Công nghệ thông tin" />
+    </div>
+    <div class="field">
+        <label for="namXuatBan">Năm xuất bản</label>
+        <input id="namXuatBan" type="number" name="namXuatBan" value="{{book.namXuatBan}}" placeholder="VD: 2025" />
+    </div>
+    <div class="field">
+        <label for="soLuong">Số lượng</label>
+        <input id="soLuong" type="number" name="soLuong" value="{{book.soLuong}}" placeholder="VD: 10" />
+    </div>
+    <div class="actions">
+        <button class="btn" type="submit">{{#if isEdit}}Lưu thay đổi{{else}}Thêm sách{{/if}}</button>
+        <a class="btn btn-outline" href="/books">Hủy</a>
+    </div>
+</form>

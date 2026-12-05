@@ -1,0 +1,15 @@
+{
+  "name": "bai04-bt03-access-monitor",
+  "version": "1.0.0",
+  "description": "Bài 03: Xây dựng hệ thống giám sát truy cập với Express Middleware",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^5.0.0"
+  }
+}

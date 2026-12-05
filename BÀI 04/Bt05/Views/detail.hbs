@@ -1,0 +1,15 @@
+<h1>Chi tiết sách: {{book.ten}}</h1>
+
+<div style="line-height:2;font-size:15px;margin-bottom:20px;">
+    <p><strong>Mã sách:</strong> {{book.ma}}</p>
+    <p><strong>Tên sách:</strong> {{book.ten}}</p>
+    <p><strong>Tác giả:</strong> {{book.tacGia}}</p>
+    <p><strong>Thể loại:</strong> <span class="tag">{{book.theLoai}}</span></p>
+    <p><strong>Năm xuất bản:</strong> {{book.namXuatBan}}</p>
+    <p><strong>Số lượng hiện có:</strong> {{book.soLuong}} quyển</p>
+</div>
+
+<div class="actions">
+    <a class="btn" href="/books/{{book.ma}}/edit">Chỉnh sửa sách</a>
+    <a class="btn btn-outline" href="/books">← Quay lại danh sách</a>
+</div>

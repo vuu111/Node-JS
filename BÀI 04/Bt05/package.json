@@ -1,0 +1,16 @@
+{
+  "name": "bai04-bt05-library-mvc",
+  "version": "1.0.0",
+  "description": "Bài 05: Website quản lý thư viện theo mô hình MVC (Express + Handlebars)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^5.0.0",
+    "hbs": "^4.2.0"
+  }
+}

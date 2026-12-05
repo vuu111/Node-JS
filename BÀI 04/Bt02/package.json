@@ -1,0 +1,15 @@
+{
+  "name": "bai04-bt02-product-lookup",
+  "version": "1.0.0",
+  "description": "Bài 02: Xây dựng website tra cứu sản phẩm với Express Framework",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^5.0.0"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "bai04-bt01-personal-website",
+  "version": "1.0.0",
+  "description": "Bài 01: Xây dựng website giới thiệu cá nhân với Express Framework - Trần Huỳnh Vũ",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^5.0.0"
+  }
+}
