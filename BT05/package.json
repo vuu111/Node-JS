@@ -1,0 +1,29 @@
+{
+  "name": "bai05-quanlycv-api",
+  "version": "1.0.0",
+  "description": "Bài thực hành 05: Hệ thống RESTful API Quản lý Công việc Hằng ngày (Node.js + Express + MongoDB)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test:api": "node scripts/test-api.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "mongodb",
+    "mongoose",
+    "rest-api",
+    "task-manager"
+  ],
+  "author": "Trần Huỳnh Vũ (CD-CNTT18B33)",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^5.0.0",
+    "mongoose": "^8.9.5"
+  }
+}
